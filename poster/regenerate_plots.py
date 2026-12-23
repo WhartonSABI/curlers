@@ -124,7 +124,7 @@ def main():
     )
 
     teams_df = pd.read_csv(
-        os.path.join(data_dir, "Teams.csv"), low_memory=False
+        os.path.join(data_dir, "Teams.csv.gz"), low_memory=False
     )
     team_names = teams_df.groupby("TeamID")["Name"].first().reset_index()
     team_stats = aggregate_by_team(results_df)

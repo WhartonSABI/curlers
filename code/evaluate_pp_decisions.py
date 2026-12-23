@@ -467,7 +467,7 @@ def main():
     # Aggregate by team
     print("Step 4: Aggregating by team...")
     team_stats = aggregate_by_team(results_df)
-    teams_df = pd.read_csv(os.path.join(data_dir, "Teams.csv"), low_memory=False)
+    teams_df = pd.read_csv(os.path.join(data_dir, "Teams.csv.gz"), low_memory=False)
     team_names = teams_df.groupby("TeamID")["Name"].first().reset_index()
     team_stats = team_stats.merge(team_names, on="TeamID", how="left")
     team_stats = team_stats.rename(columns={"Name": "TeamName"})
@@ -475,8 +475,8 @@ def main():
     
     # Save results
     print("Step 5: Saving results...")
-    results_df.to_csv(os.path.join(processed_dir, "pp_decision_evaluation.csv"), index=False)
-    team_stats.to_csv(os.path.join(processed_dir, "pp_team_stats.csv"), index=False)
+    results_df.to_csv(os.path.join(processed_dir, "pp_decision_evaluation.csv.gz"), index=False)
+    team_stats.to_csv(os.path.join(processed_dir, "pp_team_stats.csv.gz"), index=False)
     print("  Saved detailed results and team statistics to data/processed")
     
     # Generate plots

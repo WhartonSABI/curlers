@@ -153,7 +153,7 @@ if __name__ == "__main__":
     if not os.path.exists(data_dir):
         data_dir = "../data"
 
-    games = pd.read_csv(f"{data_dir}/Games.csv", low_memory=False)
+    games = pd.read_csv(f"{data_dir}/Games.csv.gz", low_memory=False)
     bt_ratings = compute_bt_ratings(games)
 
     sorted_teams = sorted(bt_ratings.items(), key=lambda x: x[1], reverse=True)
@@ -168,5 +168,5 @@ if __name__ == "__main__":
             for team_id, ability in bt_ratings.items()
         ]
     )
-    bt_df.to_csv(f"{data_dir}/bt_ratings.csv", index=False)
-    print(f"\nBradley-Terry ratings saved to {data_dir}/bt_ratings.csv")
+    bt_df.to_csv(f"{data_dir}/bt_ratings.csv.gz", index=False)
+    print(f"\nBradley-Terry ratings saved to {data_dir}/bt_ratings.csv.gz")

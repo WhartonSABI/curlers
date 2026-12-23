@@ -20,7 +20,7 @@ from ep_policy import dp_value, next_hammer
 
 
 PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PROCESSED_END_PATH = os.path.join(PROJECT_ROOT, "data", "processed", "end_level_start.csv")
+PROCESSED_END_PATH = os.path.join(PROJECT_ROOT, "data", "processed", "end_level_start.csv.gz")
 RAW_DATA_DIR = os.path.join(PROJECT_ROOT, "data", "raw")
 
 SCORE_DIFF_CLIP = (-10, 10)

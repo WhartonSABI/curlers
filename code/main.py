@@ -68,8 +68,8 @@ def main():
     print("    Building end-level start-of-end dataframe...")
     end_level_df = build_start_of_end_df(ends_prep, stones, games)
     print(f"    Built {len(end_level_df):,} end-level rows")
-    end_level_df.to_csv(os.path.join(processed_dir, "end_level_start.csv"), index=False)
-    print("    Saved end-level data to data/processed/end_level_start.csv")
+    end_level_df.to_csv(os.path.join(processed_dir, "end_level_start.csv.gz"), index=False)
+    print("    Saved end-level data to data/processed/end_level_start.csv.gz")
     print()
 
     # EDA on decision points (uses raw data, no model required)

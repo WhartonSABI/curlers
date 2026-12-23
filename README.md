@@ -49,7 +49,7 @@ streamlit run code/pp_recommender_app.py
 - Stop the app with `Ctrl+C` in the terminal
 
 Notes:
-- The app uses `data/processed/end_level_start.csv` if present; otherwise it builds from `data/raw/`.
+- The app uses `data/processed/end_level_start.csv.gz` if present; otherwise it builds from `data/raw/`.
 - `run_app.sh` creates/updates a local `.venv` and installs `requirements.txt`.
 - `requirements.txt` includes all dependencies used by the modeling pipeline and app.
 
@@ -57,13 +57,13 @@ Notes:
 Running `code/main.py` generates:
 
 ### Processed data
-- `data/processed/end_level_start.csv`  
+- `data/processed/end_level_start.csv.gz`  
   One row per team per end at start-of-end state (ref = team under observation).
-- `data/processed/pp_decision_points.csv`  
+- `data/processed/pp_decision_points.csv.gz`  
   Subset of decision-eligible states (hammer + PP available, End 1–8).
-- `data/processed/pp_decision_evaluation.csv`  
+- `data/processed/pp_decision_evaluation.csv.gz`  
   Actual vs optimal decisions with win-probability differences.
-- `data/processed/pp_team_stats.csv`  
+- `data/processed/pp_team_stats.csv.gz`  
   Aggregated team-level decision statistics.
 
 ### Plots

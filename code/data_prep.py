@@ -16,12 +16,12 @@ MEDIUM_CROWDED_RADIUS = 400
 
 def load_data(data_dir="data"):
     """Load all CSV files."""
-    stones = pd.read_csv(f"{data_dir}/Stones.csv", low_memory=False)
-    teams = pd.read_csv(f"{data_dir}/Teams.csv", low_memory=False)
-    games = pd.read_csv(f"{data_dir}/Games.csv", low_memory=False)
-    ends = pd.read_csv(f"{data_dir}/Ends.csv", low_memory=False)
-    competitors = pd.read_csv(f"{data_dir}/Competitors.csv", low_memory=False)
-    competition = pd.read_csv(f"{data_dir}/Competition.csv", low_memory=False)
+    stones = pd.read_csv(f"{data_dir}/Stones.csv.gz", low_memory=False)
+    teams = pd.read_csv(f"{data_dir}/Teams.csv.gz", low_memory=False)
+    games = pd.read_csv(f"{data_dir}/Games.csv.gz", low_memory=False)
+    ends = pd.read_csv(f"{data_dir}/Ends.csv.gz", low_memory=False)
+    competitors = pd.read_csv(f"{data_dir}/Competitors.csv.gz", low_memory=False)
+    competition = pd.read_csv(f"{data_dir}/Competition.csv.gz", low_memory=False)
     return stones, teams, games, ends, competitors, competition
 
 

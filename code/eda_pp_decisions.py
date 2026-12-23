@@ -372,9 +372,9 @@ def main():
         "EndsRemaining"
     ]
     decision_points[output_cols].to_csv(
-        os.path.join(processed_dir, "pp_decision_points.csv"), index=False
+        os.path.join(processed_dir, "pp_decision_points.csv.gz"), index=False
     )
-    print(f"Saved decision points to: {os.path.join(processed_dir, 'pp_decision_points.csv')}")
+    print(f"Saved decision points to: {os.path.join(processed_dir, 'pp_decision_points.csv.gz')}")
     
     print()
     print("=" * 80)
